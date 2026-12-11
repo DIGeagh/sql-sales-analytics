@@ -1,0 +1,2 @@
+customers,avg_invoices_per_customer,avg_days_between_purchases,min_gap_days,max_gap_days
+59,7.0,235.0,41.0,584.0

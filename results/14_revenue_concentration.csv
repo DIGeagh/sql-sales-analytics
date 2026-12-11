@@ -1,0 +1,6 @@
+customer_quintile,customers,revenue,revenue_share_pct,min_customer_value,max_customer_value
+1,12,533.44,22.9,40.62,49.62
+2,12,475.44,20.4,38.62,40.62
+3,12,455.44,19.6,37.62,38.62
+4,12,451.44,19.4,37.62,37.62
+5,11,412.84,17.7,36.64,37.62

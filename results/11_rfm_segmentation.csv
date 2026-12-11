@@ -1,0 +1,5 @@
+segment,customers,avg_recency_days,avg_invoices,avg_spend,segment_revenue
+Champions,15,69.0,7.0,41.49,622.3
+"Lapsing, lower spend",16,355.0,6.9,37.56,600.94
+"High value, at risk",14,327.0,7.0,41.33,578.68
+"Recent, lower spend",14,73.0,7.0,37.62,526.68
